@@ -1,0 +1,66 @@
+{
+  "started": "2026-12-02T11:04:39+00:00",
+  "user_agent": "DMProgLab/1.0 (coursework crawler; contact: 2025310570@example.edu)",
+  "timeout_s": 10,
+  "retries": 3,
+  "delay_s": 1.2,
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://books.toscrape.com/catalogue/page-1.html",
+      "ok": true,
+      "items": 20,
+      "bytes": 50449,
+      "seconds": 1.45
+    },
+    {
+      "page": 2,
+      "url": "https://books.toscrape.com/catalogue/page-2.html",
+      "ok": true,
+      "items": 20,
+      "bytes": 50853,
+      "seconds": 0.74
+    },
+    {
+      "page": 3,
+      "url": "https://books.toscrape.com/catalogue/page-3.html",
+      "ok": true,
+      "items": 20,
+      "bytes": 51354,
+      "seconds": 0.75
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://books.toscrape.com/catalogue/page-1.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 50469,
+      "ms": 1449
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-2.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 50877,
+      "ms": 744
+    },
+    {
+      "url": "https://books.toscrape.com/catalogue/page-3.html",
+      "attempt": 1,
+      "status": 200,
+      "bytes": 51374,
+      "ms": 747
+    }
+  ],
+  "robots": {
+    "allowed": true,
+    "reason": "robots.txt 返回 404（站点没有该文件），按 RFC 9309 视为不限制"
+  },
+  "finished": "2026-12-02T11:04:46+00:00",
+  "raw_items": 60,
+  "kept": 60,
+  "duplicates": 0,
+  "invalid": 0,
+  "total_seconds": 2.94
+}

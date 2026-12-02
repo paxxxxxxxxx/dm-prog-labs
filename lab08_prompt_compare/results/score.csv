@@ -1,0 +1,5 @@
+﻿version,name,completeness,accuracy,format,total,items,matched
+v1,零样本,8.0,9.0,0.0,68.0,5,4
+v2,角色+格式+约束,10.0,10.0,10.0,100.0,5,5
+v3,思维链+JSON,10.0,9.0,7.0,90.0,6,5
+v4,思维链+JSON+示例（迭代）,10.0,10.0,10.0,100.0,5,5

@@ -1,6 +1,6 @@
-# 数字媒体程序设计 · 实验作业（第 01–05 讲）
+# 数字媒体程序设计 · 实验作业（第 01–08 讲）
 
-2026 秋《数字媒体程序设计》五讲实验的**全部代码 + 数据 + 报告**。
+2026 秋《数字媒体程序设计》七讲实验的**全部代码 + 数据 + 报告**。
 四个实验都是「先推导、再实现/验证、最后落到一张表或一段结论」，所以每个实验目录里
 都有**可运行的脚本**；报告（docx/pdf）与插图只在本地生成、不进仓库，
 用 	ools/ 里的脚本随时可以重新产出，报告里的每个数字都能在代码里找到出处。
@@ -20,6 +20,18 @@ dm-prog-labs/
 │  ├─ src/                        matmul.c / .s / .v / _tb.v / .cu / .mu 六份源码
 │  ├─ ref/ref_matmul.py           四路一致性核对 + 指令统计 + MUSA diff
 │  └─ results/                    脚本导出的结果
+├─ lab06_scrape_flask/            第 06 讲：抓取 → CSV → Flask 展示
+│  ├─ crawler.py                  robots 检查 + UA/超时/重试/限速 + 翻页去重
+│  ├─ app.py                      Flask 读 CSV：列表、搜索、分页、空结果
+│  ├─ templates/index.html        Jinja2 模板（自动转义，防 XSS）
+│  ├─ verify_app.py               6 项功能检查 + 4 次真实 HTTP
+│  └─ to_sqlite.py                拓展：CSV → SQLite，展示层零改动
+├─ lab08_prompt_compare/          第 08 讲：三种提示词策略对比
+│  ├─ meeting_notes.md            约 800 字会议记录（任务素材）
+│  ├─ prompts/                    v1 零样本 / v2 角色+格式+约束 / v3 思维链+JSON / v4 +示例
+│  ├─ outputs/                    四版输出原文
+│  ├─ score.py                    可执行评分：完整性/准确性/格式（40/40/20）
+│  └─ gold.json                   标准答案与白名单
 ├─ lab05_network_layers/          第 05 讲：网络场景分层与协议标注
 │  ├─ scenarios.py                10 个场景的四层标注 + 六条规则自检
 │  ├─ verify.py                   ipconfig/arp/ping/nslookup/netstat 真实采集与解析
@@ -73,10 +85,19 @@ python lab05_network_layers/verify.py --md lab05_network_layers/results/verify.m
                                       --json lab05_network_layers/results/verify.json
 python lab05_network_layers/packet.py --json lab05_network_layers/results/packet.json
 
+# 第 06 讲：抓取 → CSV → 校验 →（可选）导入 SQLite
+python lab06_scrape_flask/crawler.py
+python lab06_scrape_flask/verify_app.py
+python lab06_scrape_flask/to_sqlite.py
+
+# 第 08 讲：给四版输出打分
+python lab08_prompt_compare/score.py
+
 # 重新生成插图、报告与 PDF
 python tools/make_figures.py
 python tools/make_figures_l34.py
 python tools/make_figures_l5.py
+python tools/make_figures_l68.py
 python tools/build_lab1.py   # 同理 build_lab2/3/4.py
 python tools/export_pdf.py <输入.docx> <输出.pdf>
 ```
@@ -152,6 +173,33 @@ IPv4 `10.250.206.189/16`、网关 `10.250.0.1`、DNS `10.248.98.30`、网卡 MAC
 
 一个真实的诊断结论：本机 `ping` 连 `127.0.0.1` 都 `transmit failed`（ICMP 出站被限制），
 但 TCP 连 `223.5.5.5:443` 只要 40 ms —— **ping 不通 ≠ 网不通**。
+
+**第 06 讲（爬虫 + Flask）**
+
+抓取 [books.toscrape.com](https://books.toscrape.com/)（专供爬虫练习的沙箱站）目录页 3 页：
+
+| 指标 | 实测 |
+| --- | --- |
+| 条目 | 60 条（重复 0、脏数据 0） |
+| 请求 | 3 次全部 200，总耗时 2.94 s（约 0.8 页/秒） |
+| 列表页 | GET / → 200，7444 B，首屏 10 条 + 分页 1–6 |
+| 搜索 | art 5 条 / the 24 条 / zzzzz 0 条，与 CSV 统计逐项一致 |
+| 安全 | <script> 被 Jinja2 转义成 &lt;script&gt; |
+| 拓展 | CSV → SQLite 60 条一致，展示层只换 load_items() |
+
+**第 08 讲（提示词对比）**
+
+同一模型、同一任务、同一参数，只改提示词，用 score.py 按可执行标准打分：
+
+| 版本 | 策略 | 总分 |
+| --- | --- | --- |
+| v1 | 零样本 | 68 |
+| v2 | 角色+格式+约束 | 100 |
+| v3 | 思维链+JSON | 90 |
+| v4 | 思维链+JSON+示例 | 100 |
+
+结论：最大的提升来自「固定输出格式 + 明确的取舍约束」；思维链的价值在可核查（source 字段）而不是高分；
+v3 多输出一条被格式项扣分，只加一个示例（v4）就校准回 5 条。
 
 ## 数据与口径
 

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>books.toscrape 抓取结果</title>
+<style>
+  :root { --ink:#162C46; --muted:#5b6b7d; --line:#e3e8ee; --accent:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px 20px 60px; font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;
+         color:var(--ink); background:#f6f8fb; }
+  .wrap { max-width: 980px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 6px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:20px; }
+  form { display:flex; gap:10px; margin-bottom:18px; }
+  input[type=search] { flex:1; padding:10px 14px; border:1px solid var(--line); border-radius:8px;
+                       font-size:15px; background:#fff; }
+  button { padding:10px 20px; border:0; border-radius:8px; background:var(--accent); color:#fff;
+           font-size:15px; cursor:pointer; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden;
+          box-shadow:0 1px 3px rgba(22,44,70,.08); }
+  th, td { padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); font-size:14px; }
+  th { background:var(--ink); color:#fff; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  td.num { text-align:right; font-variant-numeric: tabular-nums; }
+  .stars { color:#f59e0b; letter-spacing:1px; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px; }
+  .in { background:#e7f6ec; color:#0f7b3f; }
+  .out { background:#fdeaea; color:#b42318; }
+  .empty { background:#fff; border:1px dashed var(--line); border-radius:10px; padding:36px;
+           text-align:center; color:var(--muted); }
+  .pager { display:flex; gap:8px; align-items:center; margin-top:18px; font-size:14px; }
+  .pager a, .pager span { padding:6px 12px; border-radius:6px; text-decoration:none; color:var(--accent); }
+  .pager .on { background:var(--ink); color:#fff; }
+  .pager a:hover { background:#e8eefb; }
+  a.title:link, a.title:visited { color:var(--ink); text-decoration:none; border-bottom:1px solid #cbd6e4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>books.toscrape 抓取结果</h1>
+  <div class="sub">crawler.py 抓到 60 条 · 来自 books.toscrape.com 的目录页（每页 20 条）</div>
+
+  <form method="get" action="/">
+    <input type="search" name="q" value="zzzzz" placeholder="搜索书名，例如 poetry / music / war">
+    <button type="submit">搜索</button>
+  </form>
+
+  
+    <div class="empty">
+      没有匹配「<strong>zzzzz</strong>」的记录。<br>
+      共 60 条数据，换个关键词试试，或<a href="/">清空搜索</a>。
+    </div>
+  
+</div>
+</body>
+</html>

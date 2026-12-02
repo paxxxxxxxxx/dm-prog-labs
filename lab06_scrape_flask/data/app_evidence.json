@@ -1,0 +1,97 @@
+{
+  "checked_at": "2026-12-02T19:08:49+0800",
+  "functional": [
+    {
+      "case": "列表首页",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "books.toscrape 抓取结果",
+        "第 1 / 6 页"
+      ],
+      "forbidden": []
+    },
+    {
+      "case": "搜索 art",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "匹配 <strong>5</strong>"
+      ],
+      "forbidden": []
+    },
+    {
+      "case": "搜索无结果",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "没有匹配"
+      ],
+      "forbidden": []
+    },
+    {
+      "case": "翻页第 2 页",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "第 2 / 6 页"
+      ],
+      "forbidden": []
+    },
+    {
+      "case": "非法页码",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "第 1 / 6 页"
+      ],
+      "forbidden": []
+    },
+    {
+      "case": "XSS 转义",
+      "status": 200,
+      "ok": true,
+      "contains": [
+        "&lt;script&gt;"
+      ],
+      "forbidden": [
+        "<script>alert"
+      ]
+    }
+  ],
+  "live": [
+    {
+      "case": "首页",
+      "path": "/",
+      "status": 200,
+      "bytes": 7444,
+      "ms": 21.9,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "case": "搜索 art",
+      "path": "/?q=art",
+      "status": 200,
+      "bytes": 5251,
+      "ms": 24.0,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "case": "搜索无结果",
+      "path": "/?q=zzzzz",
+      "status": 200,
+      "bytes": 2739,
+      "ms": 15.0,
+      "content_type": "text/html; charset=utf-8"
+    },
+    {
+      "case": "第 2 页",
+      "path": "/?page=2",
+      "status": 200,
+      "bytes": 7467,
+      "ms": 2.3,
+      "content_type": "text/html; charset=utf-8"
+    }
+  ],
+  "items_csv": "data\\items.csv"
+}

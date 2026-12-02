@@ -1,0 +1,57 @@
+{
+  "rubric": "complete40/accuracy40/format20",
+  "rows": [
+    {
+      "version": "v1",
+      "name": "零样本",
+      "file": "outputs/v1_zero_shot.md",
+      "completeness": 8.0,
+      "accuracy": 9.0,
+      "format": 0.0,
+      "total": 68.0,
+      "items": 5,
+      "matched": 4,
+      "deductions": [
+        "多出无关待办：收集打印物料的发票，月底统一报销"
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "角色+格式+约束",
+      "file": "outputs/v2_role_format.md",
+      "completeness": 10.0,
+      "accuracy": 10.0,
+      "format": 10.0,
+      "total": 100.0,
+      "items": 5,
+      "matched": 5,
+      "deductions": []
+    },
+    {
+      "version": "v3",
+      "name": "思维链+JSON",
+      "file": "outputs/v3_cot_json.json",
+      "completeness": 10.0,
+      "accuracy": 9.0,
+      "format": 7.0,
+      "total": 90.0,
+      "items": 6,
+      "matched": 5,
+      "deductions": [
+        "多出无关待办：跟着陈昊做接口联调，先从只读接口入手"
+      ]
+    },
+    {
+      "version": "v4",
+      "name": "思维链+JSON+示例（迭代）",
+      "file": "outputs/v4_cot_json_fewshot.json",
+      "completeness": 10.0,
+      "accuracy": 10.0,
+      "format": 10.0,
+      "total": 100.0,
+      "items": 5,
+      "matched": 5,
+      "deductions": []
+    }
+  ]
+}

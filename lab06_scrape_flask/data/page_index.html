@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>books.toscrape 抓取结果</title>
+<style>
+  :root { --ink:#162C46; --muted:#5b6b7d; --line:#e3e8ee; --accent:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px 20px 60px; font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;
+         color:var(--ink); background:#f6f8fb; }
+  .wrap { max-width: 980px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 6px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:20px; }
+  form { display:flex; gap:10px; margin-bottom:18px; }
+  input[type=search] { flex:1; padding:10px 14px; border:1px solid var(--line); border-radius:8px;
+                       font-size:15px; background:#fff; }
+  button { padding:10px 20px; border:0; border-radius:8px; background:var(--accent); color:#fff;
+           font-size:15px; cursor:pointer; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden;
+          box-shadow:0 1px 3px rgba(22,44,70,.08); }
+  th, td { padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); font-size:14px; }
+  th { background:var(--ink); color:#fff; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  td.num { text-align:right; font-variant-numeric: tabular-nums; }
+  .stars { color:#f59e0b; letter-spacing:1px; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px; }
+  .in { background:#e7f6ec; color:#0f7b3f; }
+  .out { background:#fdeaea; color:#b42318; }
+  .empty { background:#fff; border:1px dashed var(--line); border-radius:10px; padding:36px;
+           text-align:center; color:var(--muted); }
+  .pager { display:flex; gap:8px; align-items:center; margin-top:18px; font-size:14px; }
+  .pager a, .pager span { padding:6px 12px; border-radius:6px; text-decoration:none; color:var(--accent); }
+  .pager .on { background:var(--ink); color:#fff; }
+  .pager a:hover { background:#e8eefb; }
+  a.title:link, a.title:visited { color:var(--ink); text-decoration:none; border-bottom:1px solid #cbd6e4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>books.toscrape 抓取结果</h1>
+  <div class="sub">crawler.py 抓到 60 条 · 来自 books.toscrape.com 的目录页（每页 20 条）</div>
+
+  <form method="get" action="/">
+    <input type="search" name="q" value="" placeholder="搜索书名，例如 poetry / music / war">
+    <button type="submit">搜索</button>
+  </form>
+
+  
+    <div class="meta">
+      匹配 <strong>60</strong> 条 ·
+      第 1 / 6 页
+    </div>
+    <table>
+      <thead>
+        <tr><th>#</th><th>书名</th><th class="num">价格</th><th>评分</th><th>库存</th></tr>
+      </thead>
+      <tbody>
+      
+        <tr>
+          <td class="num">1</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html" target="_blank" rel="noopener">A Light in the Attic</a></td>
+          <td class="num">£51.77</td>
+          <td><span class="stars">★★★☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">2</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html" target="_blank" rel="noopener">Tipping the Velvet</a></td>
+          <td class="num">£53.74</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">3</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/soumission_998/index.html" target="_blank" rel="noopener">Soumission</a></td>
+          <td class="num">£50.10</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">4</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/sharp-objects_997/index.html" target="_blank" rel="noopener">Sharp Objects</a></td>
+          <td class="num">£47.82</td>
+          <td><span class="stars">★★★★☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">5</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html" target="_blank" rel="noopener">Sapiens: A Brief History of Humankind</a></td>
+          <td class="num">£54.23</td>
+          <td><span class="stars">★★★★★</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">6</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/the-requiem-red_995/index.html" target="_blank" rel="noopener">The Requiem Red</a></td>
+          <td class="num">£22.65</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">7</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html" target="_blank" rel="noopener">The Dirty Little Secrets of Getting Your Dream Job</a></td>
+          <td class="num">£33.34</td>
+          <td><span class="stars">★★★★☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">8</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html" target="_blank" rel="noopener">The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull</a></td>
+          <td class="num">£17.93</td>
+          <td><span class="stars">★★★☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">9</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html" target="_blank" rel="noopener">The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics</a></td>
+          <td class="num">£22.60</td>
+          <td><span class="stars">★★★★☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">10</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/the-black-maria_991/index.html" target="_blank" rel="noopener">The Black Maria</a></td>
+          <td class="num">£52.15</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+      </tbody>
+    </table>
+
+    
+    <div class="pager">
+      
+      
+        <span class="on">1</span>
+      
+        <a href="?q=&page=2">2</a>
+      
+        <a href="?q=&page=3">3</a>
+      
+        <a href="?q=&page=4">4</a>
+      
+        <a href="?q=&page=5">5</a>
+      
+        <a href="?q=&page=6">6</a>
+      
+      <a href="?q=&page=2">下一页</a>
+    </div>
+    
+  
+</div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>books.toscrape 抓取结果</title>
+<style>
+  :root { --ink:#162C46; --muted:#5b6b7d; --line:#e3e8ee; --accent:#2563eb; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px 20px 60px; font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;
+         color:var(--ink); background:#f6f8fb; }
+  .wrap { max-width: 980px; margin:0 auto; }
+  h1 { font-size:24px; margin:0 0 6px; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:20px; }
+  form { display:flex; gap:10px; margin-bottom:18px; }
+  input[type=search] { flex:1; padding:10px 14px; border:1px solid var(--line); border-radius:8px;
+                       font-size:15px; background:#fff; }
+  button { padding:10px 20px; border:0; border-radius:8px; background:var(--accent); color:#fff;
+           font-size:15px; cursor:pointer; }
+  .meta { color:var(--muted); font-size:14px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden;
+          box-shadow:0 1px 3px rgba(22,44,70,.08); }
+  th, td { padding:11px 14px; text-align:left; border-bottom:1px solid var(--line); font-size:14px; }
+  th { background:var(--ink); color:#fff; font-weight:600; }
+  tr:last-child td { border-bottom:0; }
+  td.num { text-align:right; font-variant-numeric: tabular-nums; }
+  .stars { color:#f59e0b; letter-spacing:1px; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:99px; font-size:12px; }
+  .in { background:#e7f6ec; color:#0f7b3f; }
+  .out { background:#fdeaea; color:#b42318; }
+  .empty { background:#fff; border:1px dashed var(--line); border-radius:10px; padding:36px;
+           text-align:center; color:var(--muted); }
+  .pager { display:flex; gap:8px; align-items:center; margin-top:18px; font-size:14px; }
+  .pager a, .pager span { padding:6px 12px; border-radius:6px; text-decoration:none; color:var(--accent); }
+  .pager .on { background:var(--ink); color:#fff; }
+  .pager a:hover { background:#e8eefb; }
+  a.title:link, a.title:visited { color:var(--ink); text-decoration:none; border-bottom:1px solid #cbd6e4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>books.toscrape 抓取结果</h1>
+  <div class="sub">crawler.py 抓到 60 条 · 来自 books.toscrape.com 的目录页（每页 20 条）</div>
+
+  <form method="get" action="/">
+    <input type="search" name="q" value="" placeholder="搜索书名，例如 poetry / music / war">
+    <button type="submit">搜索</button>
+  </form>
+
+  
+    <div class="meta">
+      匹配 <strong>60</strong> 条 ·
+      第 2 / 6 页
+    </div>
+    <table>
+      <thead>
+        <tr><th>#</th><th>书名</th><th class="num">价格</th><th>评分</th><th>库存</th></tr>
+      </thead>
+      <tbody>
+      
+        <tr>
+          <td class="num">11</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html" target="_blank" rel="noopener">Starving Hearts (Triangular Trade Trilogy, #1)</a></td>
+          <td class="num">£13.99</td>
+          <td><span class="stars">★★☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">12</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html" target="_blank" rel="noopener">Shakespeare&#39;s Sonnets</a></td>
+          <td class="num">£20.66</td>
+          <td><span class="stars">★★★★☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">13</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/set-me-free_988/index.html" target="_blank" rel="noopener">Set Me Free</a></td>
+          <td class="num">£17.46</td>
+          <td><span class="stars">★★★★★</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">14</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html" target="_blank" rel="noopener">Scott Pilgrim&#39;s Precious Little Life (Scott Pilgrim #1)</a></td>
+          <td class="num">£52.29</td>
+          <td><span class="stars">★★★★★</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">15</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html" target="_blank" rel="noopener">Rip it Up and Start Again</a></td>
+          <td class="num">£35.02</td>
+          <td><span class="stars">★★★★★</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">16</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html" target="_blank" rel="noopener">Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991</a></td>
+          <td class="num">£57.25</td>
+          <td><span class="stars">★★★☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">17</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/olio_984/index.html" target="_blank" rel="noopener">Olio</a></td>
+          <td class="num">£23.88</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">18</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html" target="_blank" rel="noopener">Mesaerion: The Best Science Fiction Stories 1800-1849</a></td>
+          <td class="num">£37.59</td>
+          <td><span class="stars">★☆☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">19</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html" target="_blank" rel="noopener">Libertarianism for Beginners</a></td>
+          <td class="num">£51.33</td>
+          <td><span class="stars">★★☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+        <tr>
+          <td class="num">20</td>
+          <td><a class="title" href="https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html" target="_blank" rel="noopener">It&#39;s Only the Himalayas</a></td>
+          <td class="num">£45.17</td>
+          <td><span class="stars">★★☆☆☆</span></td>
+          <td><span class="tag in">有货</span></td>
+        </tr>
+      
+      </tbody>
+    </table>
+
+    
+    <div class="pager">
+      <a href="?q=&page=1">上一页</a>
+      
+        <a href="?q=&page=1">1</a>
+      
+        <span class="on">2</span>
+      
+        <a href="?q=&page=3">3</a>
+      
+        <a href="?q=&page=4">4</a>
+      
+        <a href="?q=&page=5">5</a>
+      
+        <a href="?q=&page=6">6</a>
+      
+      <a href="?q=&page=3">下一页</a>
+    </div>
+    
+  
+</div>
+</body>
+</html>
