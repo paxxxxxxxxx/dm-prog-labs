@@ -1,0 +1,92 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "checks": [
+    {
+      "name": "docs 可访问",
+      "ok": true,
+      "status": 200
+    },
+    {
+      "name": "/api/chat 已注册",
+      "ok": true,
+      "paths": [
+        "/api/chat",
+        "/api/chat/stream",
+        "/api/health",
+        "/api/knowledge",
+        "/api/knowledge/{node_id}",
+        "/api/learn",
+        "/api/llm/metrics",
+        "/api/llm/provider",
+        "/api/llm/providers",
+        "/api/llm/status",
+        "/api/llm/test"
+      ]
+    },
+    {
+      "name": "空消息返回 400",
+      "ok": true,
+      "status": 400,
+      "detail": "消息不能为空"
+    },
+    {
+      "name": "状态可读",
+      "ok": true,
+      "provider": null,
+      "provider_label": null,
+      "model": null,
+      "enabled": false,
+      "base_url": null,
+      "last_error": null,
+      "call_count": 0,
+      "fail_count": 0,
+      "latency_ms": null,
+      "fallback_count": 0
+    },
+    {
+      "name": "自由问答可用",
+      "ok": true,
+      "status": 200,
+      "source": "rule",
+      "model": "rule-engine",
+      "chars": 192,
+      "ms": 16.3,
+      "reply_head": "【规则引擎·收敛】\n定义：如果一个数列的项随着项数增大，越来越接近某个固定的数，就说它收敛到这个数。\n生活例子：往杯子里"
+    },
+    {
+      "name": "多轮上下文",
+      "ok": true,
+      "history_kept": 2
+    },
+    {
+      "name": "流式 SSE",
+      "ok": true,
+      "chunks": 24,
+      "chars": 192
+    },
+    {
+      "name": "供应商切换",
+      "ok": true,
+      "current_before": "",
+      "after": "custom",
+      "model": "local-model",
+      "enabled": false
+    },
+    {
+      "name": "观测指标",
+      "ok": true,
+      "call_count": 2,
+      "fail_count": 2,
+      "fallback_count": 3,
+      "last_latency_ms": null,
+      "last_error": null,
+      "success_rate": 0.0
+    },
+    {
+      "name": "导师对话仍可用",
+      "ok": true,
+      "source": "rule"
+    }
+  ],
+  "all_ok": true
+}

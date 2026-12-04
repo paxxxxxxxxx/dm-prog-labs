@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>启思学习助手</title>
+  <link rel="stylesheet" href="src/styles.css" />
+  <!--
+    本机没有 npm，所以这里用 UMD 版 React + Babel standalone 直接在浏览器里编译 src/*.jsx。
+    组件结构与 Vite 版完全一致（src/components/FreeChat.jsx、src/App.jsx、src/main.jsx），
+    只是把「构建时编译」换成了「运行时编译」。若装了 npm，把下面三行 vendor 换成 vite 的入口即可。
+  -->
+  <script src="vendor/react.production.min.js"></script>
+  <script src="vendor/react-dom.production.min.js"></script>
+  <script src="vendor/babel.min.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="src/api.js"></script>
+  <script type="text/babel" src="src/components/FreeChat.jsx" data-presets="react"></script>
+  <script type="text/babel" src="src/App.jsx" data-presets="react"></script>
+  <script type="text/babel" src="src/main.jsx" data-presets="react"></script>
+</body>
+</html>

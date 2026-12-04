@@ -1,6 +1,6 @@
-# 数字媒体程序设计 · 实验作业（第 01–08 讲）
+# 数字媒体程序设计 · 实验作业（第 01–08 讲 + 实验一）
 
-2026 秋《数字媒体程序设计》七讲实验的**全部代码 + 数据 + 报告**。
+2026 秋《数字媒体程序设计》七讲实验 + 实验一的**全部代码 + 数据 + 报告**。
 四个实验都是「先推导、再实现/验证、最后落到一张表或一段结论」，所以每个实验目录里
 都有**可运行的脚本**；报告（docx/pdf）与插图只在本地生成、不进仓库，
 用 	ools/ 里的脚本随时可以重新产出，报告里的每个数字都能在代码里找到出处。
@@ -20,6 +20,13 @@ dm-prog-labs/
 │  ├─ src/                        matmul.c / .s / .v / _tb.v / .cu / .mu 六份源码
 │  ├─ ref/ref_matmul.py           四路一致性核对 + 指令统计 + MUSA diff
 │  └─ results/                    脚本导出的结果
+├─ exp01_llm_web/                 实验一：大模型网页（通用对话 + 降级）
+│  └─ prototype/
+│     ├─ backend/                 FastAPI：llm_gateway / orchestrator / rule_engine
+│     │  ├─ main.py               /api/chat、/api/chat/stream、/api/llm/*
+│     │  ├─ verify_api.py         10 项接口验收
+│     │  └─ compare_models.py     表 1-1 三种条件的对照数据
+│     └─ frontend-react/          src/api.js + components/FreeChat.jsx（挂载在 App.jsx）
 ├─ lab06_scrape_flask/            第 06 讲：抓取 → CSV → Flask 展示
 │  ├─ crawler.py                  robots 检查 + UA/超时/重试/限速 + 翻页去重
 │  ├─ app.py                      Flask 读 CSV：列表、搜索、分页、空结果
@@ -200,6 +207,25 @@ IPv4 `10.250.206.189/16`、网关 `10.250.0.1`、DNS `10.248.98.30`、网卡 MAC
 
 结论：最大的提升来自「固定输出格式 + 明确的取舍约束」；思维链的价值在可核查（source 字段）而不是高分；
 v3 多输出一条被格式项扣分，只加一个示例（v4）就校准回 5 条。
+
+**实验一（大模型网页）**
+
+在 exp01_llm_web/prototype/ 里跑通「多供应商网关 + 自由问答 + 降级」：
+
+| 验收项 | 结果 |
+| --- | --- |
+| POST /api/chat | 已注册，/docs 可见（11 个接口） |
+| 空消息 | 400，detail=「消息不能为空」 |
+| 无 Key | source=rule、model=rule-engine，不报 500 |
+| 有模型（本机桩） | source=llm、前端显示模型名，流式逐字渲染 |
+| 加分题 | A 流式 / B 多轮 / C 观测 / D 供应商切换，全部实现 |
+
+启动：cd prototype/backend && pip install -r requirements.txt && uvicorn main:app --port 8000，
+页面在 http://127.0.0.1:8000/app/，接口文档在 /docs。
+
+> 说明：本机没有 npm，前端用 UMD 版 React + Babel standalone 直接加载 src/*.jsx（组件结构不变）；
+> 本机也没有可用的真实模型（无 Key、无 GPU、llama.cpp 无法编译），
+> compare_models.py 的「真实模型」两行由本地 OpenAI 兼容桩返回，报告里已逐处标注。
 
 ## 数据与口径
 
