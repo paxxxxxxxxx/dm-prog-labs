@@ -1,4 +1,4 @@
-# 数字媒体程序设计 · 实验作业（第 01–08 讲 + 实验一）
+# 数字媒体程序设计 · 实验作业（第 01–08 讲 + 实验一、实验二）
 
 2026 秋《数字媒体程序设计》七讲实验 + 实验一的**全部代码 + 数据 + 报告**。
 四个实验都是「先推导、再实现/验证、最后落到一张表或一段结论」，所以每个实验目录里
@@ -20,6 +20,14 @@ dm-prog-labs/
 │  ├─ src/                        matmul.c / .s / .v / _tb.v / .cu / .mu 六份源码
 │  ├─ ref/ref_matmul.py           四路一致性核对 + 指令统计 + MUSA diff
 │  └─ results/                    脚本导出的结果
+├─ exp02_rag_agent/               实验二：RAG 智能体（三路召回 + 消融）
+│  ├─ backend/
+│  │  ├─ retriever.py             BM25 / 哈希向量 / GraphRAG + RRF 融合
+│  │  ├─ agents.py                五智能体六步闭环
+│  │  ├─ eval_retrieval.py        一条命令跑 15 条 × 4 模式 + 消融 + 改写 + 调权
+│  │  ├─ make_kg.py               生成五门课程图谱语料（含新增课程）
+│  │  └─ data/kg_*.json           四门基础课 + kg_mycourse.json
+│  └─ frontend/                   学科下拉 + 检索实验面板（四路名次并排）
 ├─ exp01_llm_web/                 实验一：大模型网页（通用对话 + 降级）
 │  └─ prototype/
 │     ├─ backend/                 FastAPI：llm_gateway / orchestrator / rule_engine
@@ -226,6 +234,22 @@ v3 多输出一条被格式项扣分，只加一个示例（v4）就校准回 5 
 > 说明：本机没有 npm，前端用 UMD 版 React + Babel standalone 直接加载 src/*.jsx（组件结构不变）；
 > 本机也没有可用的真实模型（无 Key、无 GPU、llama.cpp 无法编译），
 > compare_models.py 的「真实模型」两行由本地 OpenAI 兼容桩返回，报告里已逐处标注。
+
+**实验二（RAG 智能体）**
+
+| 模式 | Top-1 | Top-3 | 平均耗时 |
+| --- | --- | --- | --- |
+| bm25 | 9/15 | 10/15 | 0.39 ms |
+| vector | 10/15 | 10/15 | 0.40 ms |
+| graph | 9/15 | 12/15 | 0.44 ms |
+| hybrid | 9/15 | 10/15 | 0.42 ms |
+
+- 消融：去图 10/15、去向量 **12/15**（向量路与 BM25 同质，反而稀释图扩展）
+- 加分 A 查询改写：10/15 → **13/15**（救回 3 条语义鸿沟）
+- 加分 D 调权：graph 权重 1.0→2.0 使 hybrid 10 → **12**；再叠加 vector 0.5 + 改写到 **15/15**
+- 新增课程：kg_mycourse.json（交互设计基础，5 个知识点）已接入并出现在学科下拉里
+
+启动：cd exp02_rag_agent/backend && uvicorn main:app --port 8000，页面在 /app/。
 
 ## 数据与口径
 

@@ -1,0 +1,16 @@
+﻿序号,query,expect,bm25 Top-3,vector Top-3,graph Top-3,hybrid Top-3,bm25 命中,vector 命中,graph 命中,hybrid 命中
+1,调和级数为什么发散,harmonic_series,harmonic_series / p_series / series_convergence,harmonic_series / monotonicity / p_series,harmonic_series / series_convergence / p_series,harmonic_series / p_series / series_convergence,√,√,√,√
+2,比值判别法失效了怎么办,ratio_test,ratio_test / integral_test / p_series,ratio_test / integral_test / think_aloud,ratio_test / series_convergence / power_series,ratio_test / integral_test / power_series,√,√,√,√
+3,幂级数的收敛半径怎么求,power_series,power_series / series_convergence / p_series,power_series / series_convergence / p_series,power_series / ratio_test,power_series / series_convergence / p_series,√,√,√,√
+4,特征值怎么求,eigen,eigen / diagonalization,eigen / task_analysis / p_series,eigen / matrix_basic / diagonalization,eigen / diagonalization / task_analysis,√,√,√,√
+5,快速排序最坏会退化到什么程度,sorting,sorting / hash_table / prototype_test,sorting / chain_rule / hash_table,sorting / complexity / hash_table,sorting / hash_table / complexity,√,√,√,√
+6,交错级数加绝对值之后还收敛吗,abs_cond_convergence,abs_cond_convergence / series_convergence / p_series,abs_cond_convergence / derivative_def / recursion,abs_cond_convergence / series_convergence / derivative_def,abs_cond_convergence / series_convergence / derivative_def,√,√,√,√
+7,复合函数求导为什么还要乘里面那层的导数,chain_rule,chain_rule / derivative_def / recursion,chain_rule / series_convergence / taylor,chain_rule / derivative_def,chain_rule / derivative_def / series_convergence,√,√,√,√
+8,矩阵的秩和方程组解的个数有什么关系,linear_system,rank / linear_system / matrix_basic,linear_system / rank / array_list,rank / matrix_basic / linear_system,rank / linear_system / matrix_basic,√,√,√,√
+9,泰勒展开离展开点远了还准吗,taylor,taylor,taylor / sorting / sequence_limit,taylor / derivative_def / sorting,taylor / sorting / derivative_def,√,√,√,√
+10,比值判别法背后的原理是什么,series_convergence,ratio_test / integral_test / p_series,ratio_test / sorting / integral_test,ratio_test / series_convergence / power_series,ratio_test / integral_test / recursion,×,×,√,×
+11,对角化需要什么前提,eigen,diagonalization / integral_test / lhopital,diagonalization / task_analysis / rank,diagonalization / eigen / task_analysis,diagonalization / integral_test / task_analysis,×,×,√,×
+12,一加二分之一加三分之一一直加下去会到无穷吗,harmonic_series,complexity / linear_system / sequence_limit,complexity / eigen / heuristic_eval,complexity / linear_system / array_list,complexity / linear_system / sequence_limit,×,×,×,×
+13,查表为什么比一个一个找要快,hash_table,determinant / graph_traversal / recursion,usability / series_convergence / determinant,determinant / matrix_basic / graph_traversal,determinant / integral_test / graph_traversal,×,×,×,×
+14,怎么判断一个界面用起来顺不顺手,usability,ratio_test / rank / determinant,linear_system / heuristic_eval / abs_cond_convergence,ratio_test / series_convergence / power_series,ratio_test / linear_system / rank,×,×,×,×
+15,为什么要先证明有界再谈收敛,series_convergence,series_convergence / abs_cond_convergence / harmonic_series,series_convergence / recursion / usability,series_convergence / sequence_limit / harmonic_series,series_convergence / harmonic_series / recursion,√,√,√,√

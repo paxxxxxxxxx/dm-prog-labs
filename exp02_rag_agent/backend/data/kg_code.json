@@ -1,0 +1,136 @@
+{
+  "subject": "程序设计",
+  "chapter": "数据结构与复杂度",
+  "nodes": [
+    {
+      "id": "complexity",
+      "name": "时间复杂度",
+      "requires": [],
+      "summary": "用大 O 描述输入规模增大时运行时间的增长量级，忽略常数与低阶项。",
+      "pitfall": "把两层循环一律当 O(n²)，忽略内层规模依赖外层的情况。",
+      "items": [
+        {
+          "q": "二分查找的时间复杂度是？",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n log n)"
+          ],
+          "answer": 1,
+          "explain": "每次排除一半，故为 O(log n)。"
+        }
+      ]
+    },
+    {
+      "id": "array_list",
+      "name": "数组与链表",
+      "requires": [
+        "complexity"
+      ],
+      "summary": "数组随机访问 O(1) 但插入删除 O(n)；链表插入 O(1) 但访问 O(n)。",
+      "pitfall": "在需要频繁随机访问的场景误选链表。",
+      "items": [
+        {
+          "q": "链表相比数组的优势是？",
+          "options": [
+            "随机访问快",
+            "插入删除快",
+            "内存更省",
+            "缓存更友好"
+          ],
+          "answer": 1,
+          "explain": "链表只需改指针即可插入删除。"
+        }
+      ]
+    },
+    {
+      "id": "hash_table",
+      "name": "哈希表",
+      "requires": [
+        "array_list"
+      ],
+      "summary": "用哈希函数把键映射到桶，平均 O(1) 查找；冲突用链地址或开放寻址解决。",
+      "pitfall": "忽略最坏情况退化到 O(n)，以及哈希函数质量的影响。",
+      "items": [
+        {
+          "q": "哈希表查找的平均复杂度是？",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n)",
+            "O(n²)"
+          ],
+          "answer": 0,
+          "explain": "平均 O(1)，最坏 O(n)。"
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "name": "排序算法",
+      "requires": [
+        "complexity"
+      ],
+      "summary": "比较排序下界 O(n log n)；快排平均 O(n log n)、最坏 O(n²)。",
+      "pitfall": "只记平均复杂度，忽略快排在有序输入下的退化。",
+      "items": [
+        {
+          "q": "快速排序的最坏时间复杂度是？",
+          "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n²)",
+            "O(log n)"
+          ],
+          "answer": 2,
+          "explain": "已有序且取端点为基准时退化为 O(n²)。"
+        }
+      ]
+    },
+    {
+      "id": "recursion",
+      "name": "递归与栈",
+      "requires": [
+        "complexity"
+      ],
+      "summary": "递归把问题分解为同构子问题，需要栈保存现场，注意递归深度。",
+      "pitfall": "忽略递归深度导致栈溢出，或不写终止条件。",
+      "items": [
+        {
+          "q": "递归函数必须包含什么？",
+          "options": [
+            "循环",
+            "终止条件",
+            "全局变量",
+            "数组"
+          ],
+          "answer": 1,
+          "explain": "没有终止条件会无限递归。"
+        }
+      ]
+    },
+    {
+      "id": "graph_traversal",
+      "name": "图的遍历",
+      "requires": [
+        "recursion"
+      ],
+      "summary": "DFS 用栈（或递归）、BFS 用队列，均 O(V+E)。",
+      "pitfall": "忘记标记已访问节点，导致重复访问或死循环。",
+      "items": [
+        {
+          "q": "BFS 通常用什么数据结构？",
+          "options": [
+            "栈",
+            "队列",
+            "堆",
+            "哈希表"
+          ],
+          "answer": 1,
+          "explain": "BFS 用队列保证按层扩展。"
+        }
+      ]
+    }
+  ]
+}

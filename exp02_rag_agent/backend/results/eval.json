@@ -1,0 +1,1063 @@
+{
+  "queries": [
+    {
+      "query": "调和级数为什么发散",
+      "expect": "harmonic_series",
+      "hard": false
+    },
+    {
+      "query": "比值判别法失效了怎么办",
+      "expect": "ratio_test",
+      "hard": false
+    },
+    {
+      "query": "幂级数的收敛半径怎么求",
+      "expect": "power_series",
+      "hard": false
+    },
+    {
+      "query": "特征值怎么求",
+      "expect": "eigen",
+      "hard": false
+    },
+    {
+      "query": "快速排序最坏会退化到什么程度",
+      "expect": "sorting",
+      "hard": false
+    },
+    {
+      "query": "交错级数加绝对值之后还收敛吗",
+      "expect": "abs_cond_convergence",
+      "hard": false
+    },
+    {
+      "query": "复合函数求导为什么还要乘里面那层的导数",
+      "expect": "chain_rule",
+      "hard": true
+    },
+    {
+      "query": "矩阵的秩和方程组解的个数有什么关系",
+      "expect": "linear_system",
+      "hard": true
+    },
+    {
+      "query": "泰勒展开离展开点远了还准吗",
+      "expect": "taylor",
+      "hard": false
+    },
+    {
+      "query": "比值判别法背后的原理是什么",
+      "expect": "series_convergence",
+      "hard": true
+    },
+    {
+      "query": "对角化需要什么前提",
+      "expect": "eigen",
+      "hard": true
+    },
+    {
+      "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+      "expect": "harmonic_series",
+      "hard": true
+    },
+    {
+      "query": "查表为什么比一个一个找要快",
+      "expect": "hash_table",
+      "hard": true
+    },
+    {
+      "query": "怎么判断一个界面用起来顺不顺手",
+      "expect": "usability",
+      "hard": true
+    },
+    {
+      "query": "为什么要先证明有界再谈收敛",
+      "expect": "series_convergence",
+      "hard": true
+    }
+  ],
+  "stats": {
+    "blocks": 93,
+    "courses": 5,
+    "nodes": 31,
+    "by_course": {
+      "高等数学": 24,
+      "微积分": 18,
+      "线性代数": 18,
+      "程序设计": 18,
+      "交互设计基础": 15
+    },
+    "rrf_k": 60,
+    "embedding": "hash-tfidf-2048"
+  },
+  "modes": {
+    "bm25": {
+      "mode": "bm25",
+      "rewrite": false,
+      "top1": 9,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.39,
+      "rows": [
+        {
+          "query": "调和级数为什么发散",
+          "expect": "harmonic_series",
+          "mode": "bm25",
+          "top3_nodes": [
+            "harmonic_series",
+            "p_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.43
+        },
+        {
+          "query": "比值判别法失效了怎么办",
+          "expect": "ratio_test",
+          "mode": "bm25",
+          "top3_nodes": [
+            "ratio_test",
+            "integral_test",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.5
+        },
+        {
+          "query": "幂级数的收敛半径怎么求",
+          "expect": "power_series",
+          "mode": "bm25",
+          "top3_nodes": [
+            "power_series",
+            "series_convergence",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.38
+        },
+        {
+          "query": "特征值怎么求",
+          "expect": "eigen",
+          "mode": "bm25",
+          "top3_nodes": [
+            "eigen",
+            "diagonalization"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.28
+        },
+        {
+          "query": "快速排序最坏会退化到什么程度",
+          "expect": "sorting",
+          "mode": "bm25",
+          "top3_nodes": [
+            "sorting",
+            "hash_table",
+            "prototype_test"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.38
+        },
+        {
+          "query": "交错级数加绝对值之后还收敛吗",
+          "expect": "abs_cond_convergence",
+          "mode": "bm25",
+          "top3_nodes": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.37
+        },
+        {
+          "query": "复合函数求导为什么还要乘里面那层的导数",
+          "expect": "chain_rule",
+          "mode": "bm25",
+          "top3_nodes": [
+            "chain_rule",
+            "derivative_def",
+            "recursion"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.43
+        },
+        {
+          "query": "矩阵的秩和方程组解的个数有什么关系",
+          "expect": "linear_system",
+          "mode": "bm25",
+          "top3_nodes": [
+            "rank",
+            "linear_system",
+            "matrix_basic"
+          ],
+          "hit1": false,
+          "hit3": true,
+          "ms": 0.42
+        },
+        {
+          "query": "泰勒展开离展开点远了还准吗",
+          "expect": "taylor",
+          "mode": "bm25",
+          "top3_nodes": [
+            "taylor"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.36
+        },
+        {
+          "query": "比值判别法背后的原理是什么",
+          "expect": "series_convergence",
+          "mode": "bm25",
+          "top3_nodes": [
+            "ratio_test",
+            "integral_test",
+            "p_series"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.39
+        },
+        {
+          "query": "对角化需要什么前提",
+          "expect": "eigen",
+          "mode": "bm25",
+          "top3_nodes": [
+            "diagonalization",
+            "integral_test",
+            "lhopital"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.33
+        },
+        {
+          "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+          "expect": "harmonic_series",
+          "mode": "bm25",
+          "top3_nodes": [
+            "complexity",
+            "linear_system",
+            "sequence_limit"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.44
+        },
+        {
+          "query": "查表为什么比一个一个找要快",
+          "expect": "hash_table",
+          "mode": "bm25",
+          "top3_nodes": [
+            "determinant",
+            "graph_traversal",
+            "recursion"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.34
+        },
+        {
+          "query": "怎么判断一个界面用起来顺不顺手",
+          "expect": "usability",
+          "mode": "bm25",
+          "top3_nodes": [
+            "ratio_test",
+            "rank",
+            "determinant"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.39
+        },
+        {
+          "query": "为什么要先证明有界再谈收敛",
+          "expect": "series_convergence",
+          "mode": "bm25",
+          "top3_nodes": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.35
+        }
+      ]
+    },
+    "vector": {
+      "mode": "vector",
+      "rewrite": false,
+      "top1": 10,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.4,
+      "rows": [
+        {
+          "query": "调和级数为什么发散",
+          "expect": "harmonic_series",
+          "mode": "vector",
+          "top3_nodes": [
+            "harmonic_series",
+            "monotonicity",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.32
+        },
+        {
+          "query": "比值判别法失效了怎么办",
+          "expect": "ratio_test",
+          "mode": "vector",
+          "top3_nodes": [
+            "ratio_test",
+            "integral_test",
+            "think_aloud"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.32
+        },
+        {
+          "query": "幂级数的收敛半径怎么求",
+          "expect": "power_series",
+          "mode": "vector",
+          "top3_nodes": [
+            "power_series",
+            "series_convergence",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.35
+        },
+        {
+          "query": "特征值怎么求",
+          "expect": "eigen",
+          "mode": "vector",
+          "top3_nodes": [
+            "eigen",
+            "task_analysis",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.26
+        },
+        {
+          "query": "快速排序最坏会退化到什么程度",
+          "expect": "sorting",
+          "mode": "vector",
+          "top3_nodes": [
+            "sorting",
+            "chain_rule",
+            "hash_table"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.4
+        },
+        {
+          "query": "交错级数加绝对值之后还收敛吗",
+          "expect": "abs_cond_convergence",
+          "mode": "vector",
+          "top3_nodes": [
+            "abs_cond_convergence",
+            "derivative_def",
+            "recursion"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.49
+        },
+        {
+          "query": "复合函数求导为什么还要乘里面那层的导数",
+          "expect": "chain_rule",
+          "mode": "vector",
+          "top3_nodes": [
+            "chain_rule",
+            "series_convergence",
+            "taylor"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.56
+        },
+        {
+          "query": "矩阵的秩和方程组解的个数有什么关系",
+          "expect": "linear_system",
+          "mode": "vector",
+          "top3_nodes": [
+            "linear_system",
+            "rank",
+            "array_list"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.44
+        },
+        {
+          "query": "泰勒展开离展开点远了还准吗",
+          "expect": "taylor",
+          "mode": "vector",
+          "top3_nodes": [
+            "taylor",
+            "sorting",
+            "sequence_limit"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.37
+        },
+        {
+          "query": "比值判别法背后的原理是什么",
+          "expect": "series_convergence",
+          "mode": "vector",
+          "top3_nodes": [
+            "ratio_test",
+            "sorting",
+            "integral_test"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.43
+        },
+        {
+          "query": "对角化需要什么前提",
+          "expect": "eigen",
+          "mode": "vector",
+          "top3_nodes": [
+            "diagonalization",
+            "task_analysis",
+            "rank"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.32
+        },
+        {
+          "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+          "expect": "harmonic_series",
+          "mode": "vector",
+          "top3_nodes": [
+            "complexity",
+            "eigen",
+            "heuristic_eval"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.43
+        },
+        {
+          "query": "查表为什么比一个一个找要快",
+          "expect": "hash_table",
+          "mode": "vector",
+          "top3_nodes": [
+            "usability",
+            "series_convergence",
+            "determinant"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.35
+        },
+        {
+          "query": "怎么判断一个界面用起来顺不顺手",
+          "expect": "usability",
+          "mode": "vector",
+          "top3_nodes": [
+            "linear_system",
+            "heuristic_eval",
+            "abs_cond_convergence"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.43
+        },
+        {
+          "query": "为什么要先证明有界再谈收敛",
+          "expect": "series_convergence",
+          "mode": "vector",
+          "top3_nodes": [
+            "series_convergence",
+            "recursion",
+            "usability"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.45
+        }
+      ]
+    },
+    "graph": {
+      "mode": "graph",
+      "rewrite": false,
+      "top1": 9,
+      "top3": 12,
+      "n": 15,
+      "mean_ms": 0.44,
+      "rows": [
+        {
+          "query": "调和级数为什么发散",
+          "expect": "harmonic_series",
+          "mode": "graph",
+          "top3_nodes": [
+            "harmonic_series",
+            "series_convergence",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.4
+        },
+        {
+          "query": "比值判别法失效了怎么办",
+          "expect": "ratio_test",
+          "mode": "graph",
+          "top3_nodes": [
+            "ratio_test",
+            "series_convergence",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.45
+        },
+        {
+          "query": "幂级数的收敛半径怎么求",
+          "expect": "power_series",
+          "mode": "graph",
+          "top3_nodes": [
+            "power_series",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.39
+        },
+        {
+          "query": "特征值怎么求",
+          "expect": "eigen",
+          "mode": "graph",
+          "top3_nodes": [
+            "eigen",
+            "matrix_basic",
+            "diagonalization"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.35
+        },
+        {
+          "query": "快速排序最坏会退化到什么程度",
+          "expect": "sorting",
+          "mode": "graph",
+          "top3_nodes": [
+            "sorting",
+            "complexity",
+            "hash_table"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.45
+        },
+        {
+          "query": "交错级数加绝对值之后还收敛吗",
+          "expect": "abs_cond_convergence",
+          "mode": "graph",
+          "top3_nodes": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.41
+        },
+        {
+          "query": "复合函数求导为什么还要乘里面那层的导数",
+          "expect": "chain_rule",
+          "mode": "graph",
+          "top3_nodes": [
+            "chain_rule",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.5
+        },
+        {
+          "query": "矩阵的秩和方程组解的个数有什么关系",
+          "expect": "linear_system",
+          "mode": "graph",
+          "top3_nodes": [
+            "rank",
+            "matrix_basic",
+            "linear_system"
+          ],
+          "hit1": false,
+          "hit3": true,
+          "ms": 0.47
+        },
+        {
+          "query": "泰勒展开离展开点远了还准吗",
+          "expect": "taylor",
+          "mode": "graph",
+          "top3_nodes": [
+            "taylor",
+            "derivative_def",
+            "sorting"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.38
+        },
+        {
+          "query": "比值判别法背后的原理是什么",
+          "expect": "series_convergence",
+          "mode": "graph",
+          "top3_nodes": [
+            "ratio_test",
+            "series_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": true,
+          "ms": 0.49
+        },
+        {
+          "query": "对角化需要什么前提",
+          "expect": "eigen",
+          "mode": "graph",
+          "top3_nodes": [
+            "diagonalization",
+            "eigen",
+            "task_analysis"
+          ],
+          "hit1": false,
+          "hit3": true,
+          "ms": 0.47
+        },
+        {
+          "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+          "expect": "harmonic_series",
+          "mode": "graph",
+          "top3_nodes": [
+            "complexity",
+            "linear_system",
+            "array_list"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.51
+        },
+        {
+          "query": "查表为什么比一个一个找要快",
+          "expect": "hash_table",
+          "mode": "graph",
+          "top3_nodes": [
+            "determinant",
+            "matrix_basic",
+            "graph_traversal"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.39
+        },
+        {
+          "query": "怎么判断一个界面用起来顺不顺手",
+          "expect": "usability",
+          "mode": "graph",
+          "top3_nodes": [
+            "ratio_test",
+            "series_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.41
+        },
+        {
+          "query": "为什么要先证明有界再谈收敛",
+          "expect": "series_convergence",
+          "mode": "graph",
+          "top3_nodes": [
+            "series_convergence",
+            "sequence_limit",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.48
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "rewrite": false,
+      "top1": 9,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.42,
+      "rows": [
+        {
+          "query": "调和级数为什么发散",
+          "expect": "harmonic_series",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "harmonic_series",
+            "p_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.43
+        },
+        {
+          "query": "比值判别法失效了怎么办",
+          "expect": "ratio_test",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "ratio_test",
+            "integral_test",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.37
+        },
+        {
+          "query": "幂级数的收敛半径怎么求",
+          "expect": "power_series",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "power_series",
+            "series_convergence",
+            "p_series"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.39
+        },
+        {
+          "query": "特征值怎么求",
+          "expect": "eigen",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "eigen",
+            "diagonalization",
+            "task_analysis"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.37
+        },
+        {
+          "query": "快速排序最坏会退化到什么程度",
+          "expect": "sorting",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "sorting",
+            "hash_table",
+            "complexity"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.44
+        },
+        {
+          "query": "交错级数加绝对值之后还收敛吗",
+          "expect": "abs_cond_convergence",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.45
+        },
+        {
+          "query": "复合函数求导为什么还要乘里面那层的导数",
+          "expect": "chain_rule",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "chain_rule",
+            "derivative_def",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.54
+        },
+        {
+          "query": "矩阵的秩和方程组解的个数有什么关系",
+          "expect": "linear_system",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "rank",
+            "linear_system",
+            "matrix_basic"
+          ],
+          "hit1": false,
+          "hit3": true,
+          "ms": 0.52
+        },
+        {
+          "query": "泰勒展开离展开点远了还准吗",
+          "expect": "taylor",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "taylor",
+            "sorting",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.39
+        },
+        {
+          "query": "比值判别法背后的原理是什么",
+          "expect": "series_convergence",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "ratio_test",
+            "integral_test",
+            "recursion"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.39
+        },
+        {
+          "query": "对角化需要什么前提",
+          "expect": "eigen",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "diagonalization",
+            "integral_test",
+            "task_analysis"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.35
+        },
+        {
+          "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+          "expect": "harmonic_series",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "complexity",
+            "linear_system",
+            "sequence_limit"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.46
+        },
+        {
+          "query": "查表为什么比一个一个找要快",
+          "expect": "hash_table",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "determinant",
+            "integral_test",
+            "graph_traversal"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.4
+        },
+        {
+          "query": "怎么判断一个界面用起来顺不顺手",
+          "expect": "usability",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "ratio_test",
+            "linear_system",
+            "rank"
+          ],
+          "hit1": false,
+          "hit3": false,
+          "ms": 0.44
+        },
+        {
+          "query": "为什么要先证明有界再谈收敛",
+          "expect": "series_convergence",
+          "mode": "hybrid",
+          "top3_nodes": [
+            "series_convergence",
+            "harmonic_series",
+            "recursion"
+          ],
+          "hit1": true,
+          "hit3": true,
+          "ms": 0.43
+        }
+      ]
+    }
+  },
+  "ablation": [
+    {
+      "key": "hybrid",
+      "label": "hybrid",
+      "top1": 9,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.45
+    },
+    {
+      "key": "no_graph",
+      "label": "去 GraphRAG（仅 BM25+向量）",
+      "top1": 10,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.44
+    },
+    {
+      "key": "no_vector",
+      "label": "去向量（仅 BM25+GraphRAG）",
+      "top1": 9,
+      "top3": 12,
+      "n": 15,
+      "mean_ms": 0.39
+    }
+  ],
+  "rewrite": {
+    "before": {
+      "mode": "hybrid",
+      "rewrite": false,
+      "top1": 9,
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.43
+    },
+    "after": {
+      "mode": "hybrid",
+      "rewrite": true,
+      "top1": 12,
+      "top3": 13,
+      "n": 15,
+      "mean_ms": 0.72
+    },
+    "improved": [
+      {
+        "query": "一加二分之一加三分之一一直加下去会到无穷吗",
+        "expect": "harmonic_series",
+        "before": [
+          "complexity",
+          "linear_system",
+          "sequence_limit"
+        ],
+        "after": [
+          "harmonic_series",
+          "p_series",
+          "series_convergence"
+        ]
+      },
+      {
+        "query": "查表为什么比一个一个找要快",
+        "expect": "hash_table",
+        "before": [
+          "determinant",
+          "integral_test",
+          "graph_traversal"
+        ],
+        "after": [
+          "hash_table",
+          "complexity",
+          "recursion"
+        ]
+      },
+      {
+        "query": "怎么判断一个界面用起来顺不顺手",
+        "expect": "usability",
+        "before": [
+          "ratio_test",
+          "linear_system",
+          "rank"
+        ],
+        "after": [
+          "usability",
+          "heuristic_eval",
+          "task_analysis"
+        ]
+      }
+    ]
+  },
+  "tuning": [
+    {
+      "dim": "RRF k",
+      "value": "10",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.43
+    },
+    {
+      "dim": "RRF k",
+      "value": "30",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.43
+    },
+    {
+      "dim": "RRF k",
+      "value": "60",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.45
+    },
+    {
+      "dim": "RRF k",
+      "value": "100",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.46
+    },
+    {
+      "dim": "graph 权重",
+      "value": "1.0",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.52
+    },
+    {
+      "dim": "graph 权重",
+      "value": "1.5",
+      "top3": 10,
+      "n": 15,
+      "mean_ms": 0.45
+    },
+    {
+      "dim": "graph 权重",
+      "value": "2.0",
+      "top3": 12,
+      "n": 15,
+      "mean_ms": 0.44
+    },
+    {
+      "dim": "graph 权重",
+      "value": "3.0",
+      "top3": 12,
+      "n": 15,
+      "mean_ms": 0.47
+    },
+    {
+      "dim": "组合调优",
+      "value": "graph2.0+vector0.5+改写",
+      "top3": 15,
+      "n": 15,
+      "mean_ms": 0.52
+    }
+  ]
+}

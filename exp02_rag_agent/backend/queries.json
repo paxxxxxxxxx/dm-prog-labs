@@ -1,0 +1,17 @@
+[
+  {"query": "调和级数为什么发散", "expect": "harmonic_series", "hard": false},
+  {"query": "比值判别法失效了怎么办", "expect": "ratio_test", "hard": false},
+  {"query": "幂级数的收敛半径怎么求", "expect": "power_series", "hard": false},
+  {"query": "特征值怎么求", "expect": "eigen", "hard": false},
+  {"query": "快速排序最坏会退化到什么程度", "expect": "sorting", "hard": false},
+  {"query": "交错级数加绝对值之后还收敛吗", "expect": "abs_cond_convergence", "hard": false},
+  {"query": "复合函数求导为什么还要乘里面那层的导数", "expect": "chain_rule", "hard": true},
+  {"query": "矩阵的秩和方程组解的个数有什么关系", "expect": "linear_system", "hard": true},
+  {"query": "泰勒展开离展开点远了还准吗", "expect": "taylor", "hard": false},
+  {"query": "比值判别法背后的原理是什么", "expect": "series_convergence", "hard": true},
+  {"query": "对角化需要什么前提", "expect": "eigen", "hard": true},
+  {"query": "一加二分之一加三分之一一直加下去会到无穷吗", "expect": "harmonic_series", "hard": true},
+  {"query": "查表为什么比一个一个找要快", "expect": "hash_table", "hard": true},
+  {"query": "怎么判断一个界面用起来顺不顺手", "expect": "usability", "hard": true},
+  {"query": "为什么要先证明有界再谈收敛", "expect": "series_convergence", "hard": true}
+]

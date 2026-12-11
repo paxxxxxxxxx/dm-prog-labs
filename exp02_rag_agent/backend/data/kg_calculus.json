@@ -1,0 +1,136 @@
+{
+  "subject": "微积分",
+  "chapter": "导数与应用",
+  "nodes": [
+    {
+      "id": "derivative_def",
+      "name": "导数定义",
+      "requires": [],
+      "summary": "导数是函数增量与自变量增量之比的极限，几何上是切线斜率。",
+      "pitfall": "只记公式不理解极限定义，遇到分段函数在分界点处容易算错。",
+      "items": [
+        {
+          "q": "导数 f'(x₀) 的几何意义是？",
+          "options": [
+            "函数值",
+            "切线斜率",
+            "曲率",
+            "面积"
+          ],
+          "answer": 1,
+          "explain": "导数就是该点切线的斜率。"
+        }
+      ]
+    },
+    {
+      "id": "chain_rule",
+      "name": "复合函数求导（链式法则）",
+      "requires": [
+        "derivative_def"
+      ],
+      "summary": "复合函数求导要由外到内逐层相乘：dy/dx = dy/du · du/dx。",
+      "pitfall": "漏乘内层导数，是最高频的计算错误。",
+      "items": [
+        {
+          "q": "求 y=sin(2x) 的导数？",
+          "options": [
+            "cos(2x)",
+            "2cos(2x)",
+            "-2cos(2x)",
+            "sin(2x)"
+          ],
+          "answer": 1,
+          "explain": "外层 sin 求导得 cos(2x)，再乘内层 2，得 2cos(2x)。"
+        }
+      ]
+    },
+    {
+      "id": "monotonicity",
+      "name": "单调性与极值",
+      "requires": [
+        "derivative_def"
+      ],
+      "summary": "导数正负决定增减；导数为 0 且变号的点才是极值点。",
+      "pitfall": "把 f'(x)=0 一律当成极值点，忽略变号检验。",
+      "items": [
+        {
+          "q": "f'(x₀)=0 时，x₀ 一定是极值点吗？",
+          "options": [
+            "一定",
+            "不一定",
+            "一定不是",
+            "无法讨论"
+          ],
+          "answer": 1,
+          "explain": "还需要导数在该点两侧变号，例如 y=x³ 在 0 处。"
+        }
+      ]
+    },
+    {
+      "id": "taylor",
+      "name": "泰勒展开",
+      "requires": [
+        "derivative_def"
+      ],
+      "summary": "用多项式在一点附近逼近函数，阶数越高越接近。",
+      "pitfall": "忽略余项的范围，导致近似在远离展开点时完全失真。",
+      "items": [
+        {
+          "q": "eˣ 在 0 处的泰勒展开前两项是？",
+          "options": [
+            "1+x",
+            "1-x",
+            "x+x²",
+            "1+x²"
+          ],
+          "answer": 0,
+          "explain": "eˣ = 1 + x + x²/2! + …，前两项就是 1+x。"
+        }
+      ]
+    },
+    {
+      "id": "optimization",
+      "name": "最值问题",
+      "requires": [
+        "monotonicity"
+      ],
+      "summary": "闭区间上连续函数的最值，只需比较驻点与端点的函数值。",
+      "pitfall": "只找驻点忘了端点，导致最值取错。",
+      "items": [
+        {
+          "q": "求闭区间上连续函数最值时，必须比较的是？",
+          "options": [
+            "只要驻点",
+            "驻点与端点",
+            "只要端点",
+            "拐点"
+          ],
+          "answer": 1,
+          "explain": "驻点 + 端点都要比较。"
+        }
+      ]
+    },
+    {
+      "id": "lhopital",
+      "name": "洛必达法则",
+      "requires": [
+        "derivative_def"
+      ],
+      "summary": "0/0 或 ∞/∞ 型极限，可用分子分母分别求导后再取极限。",
+      "pitfall": "不验证未定式类型就套用，导致答案错误。",
+      "items": [
+        {
+          "q": "洛必达法则适用的前提是？",
+          "options": [
+            "任意极限",
+            "0/0 或 ∞/∞ 型",
+            "只限 0/0",
+            "只限无穷"
+          ],
+          "answer": 1,
+          "explain": "必须是 0/0 或 ∞/∞ 未定式。"
+        }
+      ]
+    }
+  ]
+}
