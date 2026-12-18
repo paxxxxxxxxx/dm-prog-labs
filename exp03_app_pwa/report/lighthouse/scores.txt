@@ -1,0 +1,32 @@
+lighthouse 13.9.0
+performance        93
+accessibility      100
+best-practices     100
+seo                100
+agentic-browsing   43
+
+--- 未通过（score=0）的审计 ---
+
+[performance] 4 项
+  - cls-culprits-insight: Layout shift culprits
+  - network-dependency-tree-insight: Network dependency tree
+  - render-blocking-insight: Render-blocking requests
+  - layout-shifts: Avoid large layout shifts
+
+[accessibility] 0 项
+
+[best-practices] 0 项
+
+[seo] 0 项
+
+[agentic-browsing] 2 项
+  - llms-txt: llms.txt does not follow recommendations
+  - ard-schema: ARD manifest is invalid
+
+--- 关键指标 ---
+first-contentful-paint       0.8 s  score=1
+largest-contentful-paint     0.8 s  score=1
+total-blocking-time          0 ms  score=1
+cumulative-layout-shift      0.169  score=0.7
+speed-index                  0.8 s  score=1
+total-byte-weight            Total size was 153 KiB  score=1

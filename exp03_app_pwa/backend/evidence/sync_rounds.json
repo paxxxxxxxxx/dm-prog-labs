@@ -1,0 +1,37 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "queued": 1,
+      "badge_offline": "待同步 1 条",
+      "synced": 1,
+      "remaining": 0,
+      "badge_online": "待同步 0 条",
+      "before_total": 0,
+      "after_total": 1,
+      "duplicate": true
+    },
+    {
+      "round": 2,
+      "queued": 1,
+      "badge_offline": "待同步 1 条",
+      "synced": 1,
+      "remaining": 0,
+      "badge_online": "待同步 0 条",
+      "before_total": 1,
+      "after_total": 2,
+      "duplicate": true
+    },
+    {
+      "round": 3,
+      "queued": 1,
+      "badge_offline": "待同步 1 条",
+      "synced": 1,
+      "remaining": 0,
+      "badge_online": "待同步 0 条",
+      "before_total": 2,
+      "after_total": 3,
+      "duplicate": true
+    }
+  ]
+}

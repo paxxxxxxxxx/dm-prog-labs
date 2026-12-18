@@ -24,3 +24,8 @@ preview*/
 
 # 本地个人信息（姓名/学号），不要提交
 student.local.json
+
+# 前端依赖与构建缓存（dist/ 保留，它能直接被后端托管）
+**/node_modules/
+**/.vite/
+**/pnpm-lock.yaml

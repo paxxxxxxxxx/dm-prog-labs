@@ -1,0 +1,109 @@
+{
+  "steps": [
+    {
+      "step": "首次访问与 SW 接管",
+      "sw": {
+        "supported": true,
+        "scope": "http://127.0.0.1:8000/",
+        "state": "activated",
+        "controller": true
+      },
+      "controller_after_reload": true
+    },
+    {
+      "step": "断网刷新",
+      "shell_ok": true,
+      "offline_pill": "● 离线"
+    },
+    {
+      "step": "断网提交",
+      "badge": "待同步 1 条",
+      "toast": "已离线保存，等网络恢复后自动同步",
+      "queue_len": 1
+    },
+    {
+      "step": "同 client_id 再次提交",
+      "duplicate": true,
+      "response": {
+        "ok": true,
+        "duplicate": true,
+        "conflict": false,
+        "event_id": null,
+        "server_answer": null
+      }
+    },
+    {
+      "step": "升级缓存版本并刷新",
+      "caches": [
+        "qisi-pwa-v2"
+      ]
+    },
+    {
+      "step": "注销 SW 后访问",
+      "re_registered": {
+        "state": "activated",
+        "controller": true
+      }
+    }
+  ],
+  "manifest": {
+    "name": "启思学习助手",
+    "short_name": "启思",
+    "start_url": "/",
+    "display": "standalone",
+    "icons": [
+      "192x192",
+      "512x512",
+      "512x512"
+    ],
+    "theme_color": "#2b5cff"
+  },
+  "caches": {
+    "initial": {
+      "keys": [
+        "qisi-pwa-v1"
+      ],
+      "detail": {
+        "qisi-pwa-v1": [
+          "/index.html",
+          "/manifest.webmanifest",
+          "/icons/icon-512.png",
+          "/",
+          "/assets/index-CwnB939l.js",
+          "/assets/index-DUT5OZAC.css",
+          "/icons/icon-192.png"
+        ]
+      }
+    },
+    "after_bump": {
+      "keys": [
+        "qisi-pwa-v2"
+      ]
+    }
+  },
+  "queue": {
+    "after_offline_submit": [
+      {
+        "client_id": "35034f02-99ad-4a49-a7cb-34bb47699055",
+        "learner_id": "u_1001",
+        "node_id": "series_convergence",
+        "index": 0,
+        "answer": 1,
+        "ts": 1797596620450,
+        "status": "pending",
+        "attempts": 0
+      }
+    ]
+  },
+  "sync": {
+    "before_total": 0,
+    "after_total": 1,
+    "before_by_node": {},
+    "after_by_node": {
+      "series_convergence": 1
+    },
+    "badge_after": "待同步 0 条",
+    "toast_after": "同步完成：成功 1 条，重复 0 条，冲突 0 条",
+    "queue_after": []
+  }
+}
