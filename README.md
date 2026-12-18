@@ -1,4 +1,4 @@
-# 数字媒体程序设计 · 实验作业（第 01–08 讲 + 实验一、实验二）
+# 数字媒体程序设计 · 实验作业（第 01–08 讲 + 实验一、二、三）
 
 2026 秋《数字媒体程序设计》七讲实验 + 实验一的**全部代码 + 数据 + 报告**。
 四个实验都是「先推导、再实现/验证、最后落到一张表或一段结论」，所以每个实验目录里
@@ -20,6 +20,10 @@ dm-prog-labs/
 │  ├─ src/                        matmul.c / .s / .v / _tb.v / .cu / .mu 六份源码
 │  ├─ ref/ref_matmul.py           四路一致性核对 + 指令统计 + MUSA diff
 │  └─ results/                    脚本导出的结果
+├─ exp03_app_pwa/                 实验三：APP / PWA（可安装 + 离线队列）
+│  ├─ backend/                    FastAPI：/api/answer（幂等+冲突）、/api/report、托管 dist
+│  ├─ frontend/                   Vite + React：public/sw.js、src/queue.js、manifest、icons
+│  └─ report/lighthouse/          Lighthouse 13.9 原始报告（json/html）
 ├─ exp02_rag_agent/               实验二：RAG 智能体（三路召回 + 消融）
 │  ├─ backend/
 │  │  ├─ retriever.py             BM25 / 哈希向量 / GraphRAG + RRF 融合
@@ -250,6 +254,22 @@ v3 多输出一条被格式项扣分，只加一个示例（v4）就校准回 5 
 - 新增课程：kg_mycourse.json（交互设计基础，5 个知识点）已接入并出现在学科下拉里
 
 启动：cd exp02_rag_agent/backend && uvicorn main:app --port 8000，页面在 /app/。
+
+**实验三（APP / PWA）**
+
+| 验收项 | 实测 |
+| --- | --- |
+| 构建 | Vite 5.4.21：ssets/index-*.js 149 KB + index-*.css 2.7 KB |
+| Service Worker | activated，页面被接管；qisi-pwa-v1，7 项缓存 |
+| 断网刷新 | 应用壳可用，「● 离线」提示 |
+| 断网答题 | 入队成功，角标「待同步 1 条」 |
+| 恢复网络 | 自动同步：报告 0→1（3 轮都成功），队列清空 |
+| 幂等 | 同 client_id 再提交：duplicate=true（3/3） |
+| 缓存升级 | qisi-pwa-v1 → qisi-pwa-v2，旧缓存被清 |
+| Lighthouse | Performance 93 / Accessibility 100 / Best Practices 100 / SEO 100 |
+
+启动：cd exp03_app_pwa/backend && uvicorn main:app --port 8000，页面在 /。
+（前端已在 rontend/dist/，改前端后需 cd frontend && pnpm run build）
 
 ## 数据与口径
 
